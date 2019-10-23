@@ -9,20 +9,23 @@ At this point of development is planned just for indoor air quality monitoring,a
 - Detects the following values:
    - TVOC,CO2,Temperature,Humidity
 -  Graphs in real time the values detected for each variable
--  The graph changes color according to [IMECA toxicity Indeces](http://www.aire.cdmx.gob.mx/descargas/monitoreo/normatividad/NADF-009-AIRE-2017.pdf):
+-  The graph changes color according to [IMECA toxicity Indeces](http://www.aire.cdmx.gob.mx/descargas/monitoreo/normatividad/NADF-009-AIRE-2017.pdf)
 
-What are safe levels of CO2 in rooms?
+### What are safe levels of CO2 in rooms?
 
-CO2
-250-350ppm	Normal background concentration in outdoor ambient air
+### CO2
 
-350-1,000ppm	Concentrations typical of occupied indoor spaces with good air exchange
+250-350ppm---	Normal background concentration in outdoor ambient air.
 
-1,000-2,000ppm	Complaints of drowsiness and poor air.
+350-1,000ppm---	Concentrations typical of occupied indoor spaces with good air exchange.
 
-2,000-5,000 ppm	Headaches, sleepiness and stagnant, stale, stuffy air. Poor concentration, loss of attention, increased 
+1,000-2,000ppm---	Complaints of drowsiness and poor air.
+
+2,000-5,000ppm---	Headaches, sleepiness and stagnant, stale, stuffy air. Poor concentration, loss of attention, increased 
                 heart rate and slight nausea may also be present.
 
-5,000 ppm       Workplace exposure limit (as 8-hour TWA) in most jurisdictions.
+5,000 ppm---      Workplace exposure limit (as 8-hour TWA) in most jurisdictions.
 
->40,000 ppm	Exposure may lead to serious oxygen deprivation resulting in permanent brain damage, coma, even death.
+Greater than 40,000 ppm---	Exposure may lead to serious oxygen deprivation resulting in permanent brain damage, coma, even death.
+
+Retrieved from: [Environmental Health | Carbon Dioxide](https://www.dhs.wisconsin.gov/chemical/carbondioxide.htm)

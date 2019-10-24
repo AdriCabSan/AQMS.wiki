@@ -29,3 +29,21 @@ At this point of development is planned just for indoor air quality monitoring,a
 Greater than 40,000 ppm---	Exposure may lead to serious oxygen deprivation resulting in permanent brain damage, coma, even death.
 
 Retrieved from: [Environmental Health | Carbon Dioxide](https://www.dhs.wisconsin.gov/chemical/carbondioxide.htm)
+
+### What are safe levels of TVOC in rooms?
+
+### TVOC
+
+1-40 ppb---	Normal
+
+40-100 ppb---	Eye and airway irritation
+
+100-250 ppb---	Sensory irritation
+
+250-450 ppb---	Eye, sensory and airway irritation
+
+450-750 ppb---	Cancer risk
+
+750 ppb or more---	Cancer and skin/eye/ respiratory irritation
+
+Retrieved from: [Indoor Air Quality](https://iaqscience.lbl.gov/voc-intro)
